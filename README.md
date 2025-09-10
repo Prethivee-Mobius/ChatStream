@@ -1,1 +1,1 @@
-# ChatStream
+# ChatStream application
